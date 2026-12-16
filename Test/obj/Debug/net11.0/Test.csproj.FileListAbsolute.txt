@@ -1,0 +1,17 @@
+C:\Users\Dave\C-Calculator\test\obj\Debug\net11.0\Test.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Dave\C-Calculator\test\obj\Debug\net11.0\Test.AssemblyInfoInputs.cache
+C:\Users\Dave\C-Calculator\test\obj\Debug\net11.0\Test.AssemblyInfo.cs
+C:\Users\Dave\C-Calculator\test\obj\Debug\net11.0\Test.csproj.CoreCompileInputs.cache
+C:\Users\Dave\C-Calculator\test\obj\Debug\net11.0\Test.sourcelink.json
+C:\Users\Dave\C-Calculator\test\bin\Debug\net11.0\Test.exe
+C:\Users\Dave\C-Calculator\test\bin\Debug\net11.0\Test.deps.json
+C:\Users\Dave\C-Calculator\test\bin\Debug\net11.0\Test.runtimeconfig.json
+C:\Users\Dave\C-Calculator\test\bin\Debug\net11.0\Test.runtimeconfig.dev.json
+C:\Users\Dave\C-Calculator\test\bin\Debug\net11.0\Test.dll
+C:\Users\Dave\C-Calculator\test\bin\Debug\net11.0\Test.pdb
+C:\Users\Dave\C-Calculator\test\obj\Debug\net11.0\Test.dll
+C:\Users\Dave\C-Calculator\test\obj\Debug\net11.0\refint\Test.dll
+C:\Users\Dave\C-Calculator\test\obj\Debug\net11.0\Test.pdb
+C:\Users\Dave\C-Calculator\test\obj\Debug\net11.0\Test.genruntimeconfig.cache
+C:\Users\Dave\C-Calculator\test\obj\Debug\net11.0\ref\Test.dll
+C:\Users\Dave\C-Calculator\test\obj\Debug\net11.0\Test.csproj.Up2Date
